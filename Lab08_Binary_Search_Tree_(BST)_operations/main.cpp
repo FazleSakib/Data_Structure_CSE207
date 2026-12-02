@@ -17,7 +17,10 @@ int main()
     bst->inOrderTraversal(bst->root);
     cout << "\npostOrderTraversal " << endl;
     bst->postOrderTraversal(bst->root);
-    cout<<"\n";
+    cout << "\n";
+    cout << "\nLevelOrderTraversal " << endl;
+    bst->levelOrder();
+    cout << "\n";
 
     // Call search using -> and pass bst->root
     if (bst->search(bst->root))
