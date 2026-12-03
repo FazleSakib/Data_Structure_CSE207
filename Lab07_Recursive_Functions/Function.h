@@ -1,5 +1,8 @@
 #include <iostream>
+#include <algorithm>
+#include <string>
 using namespace std;
+
 class Function
 {
 public:
@@ -34,12 +37,12 @@ public:
     }
 
     // print the numbers 1 to 100 in reverse order.
-    void reverse(int val)
+    void number(int val)
     {
         if (val > 0)
         {
             cout << val << "\t";
-            reverse(val - 1);
+            number(val - 1);
         }
     }
 
@@ -67,5 +70,14 @@ public:
             return false;
         }
         return palindrome(word.substr(1, word.length() - 2));
+
+    }
+
+    // alternative
+
+    bool algorithmPalindrome(string word){
+        string reversed = word;
+        reverse(reversed.begin(), reversed.end());
+        return word == reversed;
     }
 };
