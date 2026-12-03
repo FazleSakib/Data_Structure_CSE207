@@ -15,7 +15,7 @@ int main()
     cout << "Fibonacci of 3  ->     " << f.fibonacci(3) << endl;
 
     cout << "reverse print " << endl;
-    f.reverse(100);
+    f.number(100);
 
     cout << "JAVA print " << endl;
     f.times(100);
@@ -24,4 +24,9 @@ int main()
     cout << f.palindrome("abba")<< endl;
     cout << f.palindrome("elile")<< endl;
     cout << f.palindrome("azazj")<< endl;
+
+    cout << "algorithmPalindrome  " << endl;
+    cout << f.algorithmPalindrome("abba")<< endl;
+    cout << f.algorithmPalindrome("elile")<< endl;
+    cout << f.algorithmPalindrome("azazj")<< endl;
 }
