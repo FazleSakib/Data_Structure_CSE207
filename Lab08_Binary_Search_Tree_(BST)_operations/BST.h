@@ -24,15 +24,16 @@ public:
     }
 
     // printing in pre-order, in-order, post-order and level-order with recursive algorithms.
-    void preOrderTraversal(Node * temp){
+    void preOrderTraversal(Node *temp)
+    {
         if (temp != nullptr)
         {
             cout << temp->data << " ";
             preOrderTraversal(temp->left);
             preOrderTraversal(temp->right);
-        } 
+        }
     }
-    
+
     void inOrderTraversal(Node *temp)
     {
         if (temp != nullptr)
@@ -54,24 +55,26 @@ public:
     }
 
     // level order
-    void levelOrder() {
+    void levelOrder()
+    {
         if (root == nullptr)
             return;
 
-        queue<Node*> q;
+        queue<Node *> q;
         q.push(root);
 
-        while (!q.empty()) {
-            Node* current = q.front();
+        while (!q.empty())
+        {
+            Node *temp = q.front();
             q.pop();
 
-            cout << current->data << " ";
+            cout << temp->data << " ";
 
-            if (current->left != nullptr)
-                q.push(current->left);
+            if (temp->left != nullptr)
+                q.push(temp->left);
 
-            if (current->right != nullptr)
-                q.push(current->right);
+            if (temp->right != nullptr)
+                q.push(temp->right);
         }
 
         cout << endl;
@@ -180,20 +183,23 @@ public:
         return searchDataRecursive(root, item);
     }
 
-    bool searchDataRecursive(Node* root, int item){
-        if(root == nullptr){
+    bool searchDataRecursive(Node *root, int item)
+    {
+        if (root == nullptr)
+        {
             return false;
         }
-        else if (item < root-> data){
+        else if (item < root->data)
+        {
             return searchDataRecursive(root->left, item);
         }
-        else if(item> root->data){
+        else if (item > root->data)
+        {
             return searchDataRecursive(root->right, item);
         }
-        else{
+        else
+        {
             return true;
         }
     }
-
-
 };
