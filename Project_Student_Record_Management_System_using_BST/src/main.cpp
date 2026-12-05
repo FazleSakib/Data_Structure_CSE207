@@ -37,16 +37,16 @@ int main()
             }
 
             cin.ignore();
-            cout << "Enter student Name:";
+            cout << "Enter student Name:    ";
             getline(cin, name);
 
-            cout << "Enter course enrolled:";
+            cout << "Enter course enrolled:    ";
             getline(cin, course);
 
-            cout << "Enter total marks: ";
+            cout << "Enter total marks:   ";
             cin >> totalMarks;
 
-            cout << "Enter CGPA: ";
+            cout << "Enter CGPA:    ";
             cin >> cgpa;
 
             cout << "Roll number: " << roll << "\n";
@@ -71,11 +71,11 @@ int main()
             int status = bst.deleteRecord(roll);
             if (status == 0)
             {
-                cout << "student record with Roll " << roll << " deleted successfully\n";
+                cout << "student record with Roll  " << roll << "  deleted successfully\n";
             }
             else
             {
-                cout << "student record with Roll " << roll << " not found\n";
+                cout << "student record with Roll  " << roll << "  not found\n";
             }
         }
         else if (choice == 4)
