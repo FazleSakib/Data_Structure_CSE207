@@ -235,7 +235,7 @@ public:
                 temp = temp->right;
             }
         }
-        cout << "Student data" << roll << "didnt found \n";
+        cout << "Student data   " << roll << "  didnt found \n";
     }
 
     int deleteRecord(int roll)
