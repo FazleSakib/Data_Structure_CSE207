@@ -1,12 +1,12 @@
 # 🎓 Student Record Management System using Binary Search Tree (BST)
 
-A C++ console-based application built for **CSE207 (Data Structures)** at **East West University (EWU)**. This project uses a **Binary Search Tree (BST)** to efficiently store, search, update, delete, and display student records sorted by Student ID, with persistent file storage.
+A C++ console-based application built. This project uses a **Binary Search Tree (BST)** to efficiently store, search, update, delete, and display student records sorted by Student ID, with persistent file storage.
 
 ---
 
 ## ✨ Features
 - **Add Student Record:** Insert new student details (Student ID, Name, Department, CGPA, etc.) into the BST while maintaining sorted order.
-- **Search Student:** Quickly look up any student record by their unique Student ID in \(O(\log n)\) average time.
+- **Search Student:** Quickly look up any student record by their unique Student ID in `O(log n)` average time.
 - **Update Record:** Modify existing student information without duplicating entries.
 - **Delete Student Record:** Remove a student node cleanly from the BST (handling leaf nodes, single-child nodes, and two-child nodes via in-order successor).
 - **Display All Records:** Print all student records in ascending order of Student ID using **In-Order Traversal**.
@@ -64,10 +64,10 @@ Project_Student_Record_Management_System_using_BST/
 
 | Operation | Average Case | Worst Case (Skewed Tree) |
 | :--- | :---: | :---: |
-| **Insert Student** | $O(\log n)$ | $O(n)$ |
-| **Search by ID** | $O(\log n)$ | $O(n)$ |
-| **Delete Student** | $O(\log n)$ | $O(n)$ |
-| **Display Sorted (In-Order)** | $O(n)$ | $O(n)$ |
+| **Insert Student** | `O(log n)` | `O(n)` |
+| **Search by ID** | `O(log n)` | `O(n)` |
+| **Delete Student** | `O(log n)` | `O(n)` |
+| **Display Sorted (In-Order)** | `O(n)` | `O(n)` |
 
 ---
 
